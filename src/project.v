@@ -1,6 +1,4 @@
 /*
- * tt_um_hahazhar_mypet — a Tamagotchi-style virtual pet for one Tiny Tapeout tile.
- * VGA version: runs on https://vga-playground.com/ and on a TinyVGA Pmod.
  *
  * Clock : 25.175 MHz (VGA pixel clock), 640x480 @ 60 Hz.
  * The pet lives on an 8x8 "LED matrix" drawn in the middle of the screen.
