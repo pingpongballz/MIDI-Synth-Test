@@ -28,7 +28,7 @@ module tb ();
 `endif
 
   // The virtual pet:
-  tt_um_hahazhar_mypet user_project (
+  tt_um_yf_pet user_project (
 
       // Include power ports for the Gate Level test:
 `ifdef GL_TEST
