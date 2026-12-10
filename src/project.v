@@ -30,7 +30,7 @@
  */
 `default_nettype none
 
-module tt_um_hahazhar_mypet #(
+module tt_um_yf_pet #(
     // FAST mode: one game second every 2^FAST_LINES lines (at the pixels where
     // hpos is a multiple of 2^FAST_PIX). Defaults: 8 game seconds per frame.
     // The simulation tests use FAST_LINES = 0, FAST_PIX = 6 to get through days quickly.
